@@ -3,6 +3,7 @@ using Microsoft.EntityFrameworkCore;
 
 namespace EmployeeManagerApp.Data
 {
+
     public class ApplicationDbContext : DbContext
     {
         public ApplicationDbContext(DbContextOptions<ApplicationDbContext> options)
@@ -11,5 +12,6 @@ namespace EmployeeManagerApp.Data
         }
 
         public DbSet<Employee> Employees { get; set; }
+        public DbSet<Equipment> Equipment { get; set; }
     }
 }
